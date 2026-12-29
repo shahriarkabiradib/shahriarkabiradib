@@ -23,4 +23,4 @@ Before this I was a general banking intern at NRB Bank in Dhaka, where I helped 
 
 ## Looking for
 
-A capstone internship in Auckland: 400 hours, from 25 January to 9 May 2027. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/shahriar-kabir-adib-457391186).
+A capstone internship in Auckland: 400 hours, from 25 January to 9 June 2027. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/shahriar-kabir-adib-457391186).
