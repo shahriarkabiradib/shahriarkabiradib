@@ -4,6 +4,8 @@ I turn messy business records into reports people act on. I'm studying a Master 
 
 Before this I was a general banking intern at NRB Bank in Dhaka, where I helped with credit appraisals and checked loan files against policy. These days I also order stock across more than 1,000 product variations at Big Pots and More in Auckland.
 
+You can see my projects and try some of them on [my website](https://shahriarkabiradib.github.io).
+
 ## What I've built
 
 | Project | The question | One thing I found |
