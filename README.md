@@ -8,7 +8,7 @@ Before this I was a general banking intern at NRB Bank in Dhaka, where I helped 
 
 | Project | The question | One thing I found |
 |---|---|---|
-| [Grocery demand and stockouts](https://github.com/XOMBi3-SKA/grocery-demand-stockout) | What should a grocery store order, and when? | Promotions look like they lift sales by 12% to 54%. Compared like for like, doubling the items on promotion adds 4.1% at best |
+| [Grocery demand and stockouts](https://github.com/XOMBi3-SKA/grocery-demand-stockout) | What should a grocery store order, and when? | Promotion days sell 12% to 54% more than other days. Compared within the same store, month and weekday, the lift is 4.0% at best |
 | [Loan affordability redesign](https://github.com/XOMBi3-SKA/loan-affordability-redesign) | How could a made up NZ lender check affordability without treating every loan as a hard one? | On a public overseas sample, 8.9% of the applications my rules cleared were marked as bad credit, against 28.2% overall. The rules still flag 41%, so they need tuning |
 | [Pizza sales pipeline](https://github.com/XOMBi3-SKA/pizza-sales-bi-pipeline) | What does a year of till data say about staffing and the menu? | 32% of orders arrive between 5pm and 8pm, and the XXL size sold only 28 pizzas all year |
 | [Online shoppers](https://github.com/XOMBi3-SKA/online-shoppers-purchase-intent) | Which visits to an online shop end in a purchase? | Visits that reached a page with a recorded value bought 56.3% of the time. The rest bought 3.9% of the time |
