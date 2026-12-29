@@ -1,0 +1,24 @@
+# Hi, I'm Shahriar
+
+I turn messy business records into reports people act on. I'm studying a Master of Business Informatics, majoring in Business Analytics, at Yoobee in Auckland.
+
+Before this I was a general banking intern at NRB Bank in Dhaka, where I helped with credit appraisals and checked loan files against policy. These days I also order stock across more than 1,000 product variations at Big Pots and More in Auckland.
+
+## What I've built
+
+| Project | The question | One thing I found |
+|---|---|---|
+| [Grocery demand and stockouts](https://github.com/XOMBi3-SKA/grocery-demand-stockout) | What should a grocery store order, and when? | Promotions look like they lift sales by 12% to 54%. Compared like for like, doubling the items on promotion adds 4.1% at best |
+| [Pizza sales pipeline](https://github.com/XOMBi3-SKA/pizza-sales-bi-pipeline) | What does a year of till data say about staffing and the menu? | 32% of orders arrive between 5pm and 8pm, and the XXL size sold only 28 pizzas all year |
+| [Online shoppers](https://github.com/XOMBi3-SKA/online-shoppers-purchase-intent) | Which visits to an online shop end in a purchase? | Visits that reached a page with a recorded value bought 56.3% of the time. The rest bought 3.9% of the time |
+| [College database redesign](https://github.com/XOMBi3-SKA/college-database-redesign) | How do you stop bad records getting in? | The new design rejected all 19 bad changes I threw at it. Two gaps are still open, and the README lists them |
+
+## What I work with
+
+* **Data:** Python (pandas, scikit-learn), SQL (SQLite, MySQL), Excel
+* **Reporting:** Power BI
+* **Design:** star schemas, ETL, ER diagrams in draw.io
+
+## Looking for
+
+A capstone internship in Auckland: 400 hours, from 25 January to 9 May 2027. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/shahriar-kabir-adib-457391186).
